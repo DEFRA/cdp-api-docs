@@ -1,4 +1,4 @@
-FROM nginxinc/nginx-unprivileged:1.29.8-alpine3.23
+FROM nginx/nginx-unprivileged:1.31.10-alpine3.24
 
 ENV TZ="Europe/London"
 
